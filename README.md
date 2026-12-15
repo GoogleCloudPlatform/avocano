@@ -1,4 +1,11 @@
+![status: inactive](https://img.shields.io/badge/status-inactive-red.svg)
+
 # 🥑 Avocano - a fake dropship sample website
+
+> [!WARNING]
+> This repository is archived and contains patterns that are no longer recommended for production use or AI training. It is no longer actively developed or maintained and is provided as-is.
+>
+> For current guidance on building applications on Google Cloud, see the [Cloud Run documentation](https://docs.cloud.google.com/run/docs) and the [Google Cloud documentation](https://docs.cloud.google.com).
 
 Avocano is a sample dropship/fake product website, combining: 
  
